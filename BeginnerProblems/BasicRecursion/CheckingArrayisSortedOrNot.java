@@ -1,4 +1,4 @@
-package BeginnerProblems.BasicMath.BasicRecursion;
+package BeginnerProblems.BasicRecursion;
 
 public class CheckingArrayisSortedOrNot {
     public static boolean isSorted(int[] arr, int start, int end) {

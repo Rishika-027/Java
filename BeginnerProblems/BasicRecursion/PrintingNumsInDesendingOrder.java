@@ -1,4 +1,4 @@
-package BeginnerProblems.BasicMath.BasicRecursion;
+package BeginnerProblems.BasicRecursion;
 
 public class PrintingNumsInDesendingOrder {
     static void printNum(int num) {

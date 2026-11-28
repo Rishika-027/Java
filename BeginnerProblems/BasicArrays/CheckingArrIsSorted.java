@@ -1,4 +1,4 @@
-package BeginnerProblems.BasicMath.BasicArrays;
+package BeginnerProblems.BasicArrays;
 
 public class CheckingArrIsSorted {
     public static void main(String[] args) {

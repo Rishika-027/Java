@@ -1,4 +1,4 @@
-package BeginnerProblems.BasicMath.BasicArrays;
+package BeginnerProblems.BasicArrays;
 
 import java.util.Arrays;
 

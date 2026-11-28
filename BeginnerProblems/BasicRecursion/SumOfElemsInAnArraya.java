@@ -1,4 +1,4 @@
-package BeginnerProblems.BasicMath.BasicRecursion;
+package BeginnerProblems.BasicRecursion;
 
 public class SumOfElemsInAnArraya {
     int sum = 0;

@@ -1,4 +1,4 @@
-package BeginnerProblems.BasicMath.BasicRecursion;
+package BeginnerProblems.BasicRecursion;
 
 public class Fibonacci {
     int count = 0;

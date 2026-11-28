@@ -1,4 +1,4 @@
-package BeginnerProblems.BasicMath.BasicRecursion;
+package BeginnerProblems.BasicRecursion;
 
 public class PrintingNumsFromNTo1 {
     int count = 1;
